@@ -1,0 +1,55 @@
+[
+  {
+    "url": "https://www.youtube.com/@RealCandaceO/streams",
+    "name": "Candace Owens",
+    "max_videos": 50
+  },
+  {
+    "url": "https://www.youtube.com/@Iancarrollshow/videos",
+    "name": "Ian Carroll",
+    "max_videos": 50
+  },
+  {
+    "url": "https://www.youtube.com/@Iancarrollshow/streams",
+    "name": "Ian Carroll",
+    "max_videos": 50
+  },
+  {
+    "url": "https://www.youtube.com/@TuckerCarlson",
+    "name": "Tucker Carlson",
+    "max_videos": 50
+  },
+  {
+    "url": "https://www.youtube.com/@coachcolin",
+    "name": "Coach Colin",
+    "max_videos": 50
+  },
+  {
+    "url": "https://www.youtube.com/@ShawnRyanShow",
+    "name": "Shawn Ryan Show",
+    "max_videos": 50
+  },
+  {
+    "url": "https://www.youtube.com/@WolvesAndFinance",
+    "name": "Wolves and Finance",
+    "max_videos": 50
+  },
+  {
+    "url": "https://www.youtube.com/@WhiteHouse",
+    "name": "White House",
+    "max_videos": 50
+  },
+  {
+    "url": "https://www.youtube.com/@RealCharlieKirk",
+    "name": "Post-CK-YouTube",
+    "max_videos": 50,
+    "date_after": "20250910"
+  },
+  {
+    "url": "https://www.youtube.com/@RealCharlieKirk",
+    "name": "The-Real-Charlie-Kirk-YT-Channel",
+    "max_videos": 100,
+    "date_before": "20250909",
+    "date_after": "20250310"
+  }
+]

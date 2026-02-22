@@ -1,0 +1,5 @@
+# example proxy list for fetch_innertube
+# add one per line; supports http://, https://, or socks5:// prefixes
+socks5://127.0.0.1:9050  # Tor local proxy
+# http://203.0.113.5:8080
+# 192.0.2.10:3128
